@@ -11,7 +11,7 @@ const MALLOG24_URL =
   'https://mallog24.com'
 const MALLOG24_INFO_URL = '/mallog24'
 const MALLOG24_GUIDE_URL = '/mallog24-guide'
-const MALLOG24_PRICING_URL = `${MALLOG24_URL}/pricing`
+const MALLOG24_ACCESS_URL = `${MALLOG24_URL}/pricing`
 const PLAY_STORE_URL = process.env.NEXT_PUBLIC_PLAY_STORE_URL || 'https://play.google.com/store/apps/details?id=com.mallog24.app&pcampaignid=web_share'
 const APP_STORE_URL = process.env.NEXT_PUBLIC_APP_STORE_URL || 'https://apps.apple.com/us/app/mallog24/id6765552782'
 const BUSINESS_NAME = process.env.NEXT_PUBLIC_BUSINESS_NAME || 'OURS'
@@ -248,9 +248,9 @@ export default function Home({ darkMode, setDarkMode, uiTheme, setUiTheme, uiThe
             </p>
 
             <div className="mb-8 flex flex-wrap items-center justify-center gap-2">
-              <span className="px-3 py-1 rounded-full text-xs font-semibold ours-chip">첫 가입 30일 Pro 체험</span>
-              <span className="px-3 py-1 rounded-full text-xs font-semibold ours-chip">무료 월 10시간</span>
-              <span className="px-3 py-1 rounded-full text-xs font-semibold ours-chip">Pro 월 8,800원(VAT 포함) 무제한</span>
+              <span className="px-3 py-1 rounded-full text-xs font-semibold ours-chip">로그인 사용자 무료</span>
+              <span className="px-3 py-1 rounded-full text-xs font-semibold ours-chip">변환 횟수 제한 없음</span>
+              <span className="px-3 py-1 rounded-full text-xs font-semibold ours-chip">결제 및 구독 없음</span>
             </div>
 
             <div className="flex flex-col items-center justify-center gap-3">
@@ -264,7 +264,7 @@ export default function Home({ darkMode, setDarkMode, uiTheme, setUiTheme, uiThe
                 </svg>
               </a>
               <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-sm font-semibold">
-                <a href={MALLOG24_PRICING_URL} className="ours-link transition-colors">요금제 보기</a>
+                <a href={MALLOG24_ACCESS_URL} className="ours-link transition-colors">무료 이용 안내</a>
                 <Link href={MALLOG24_GUIDE_URL} className="ours-link transition-colors">사용 가이드</Link>
                 <a href={PLAY_STORE_URL} target="_blank" rel="noreferrer" className="ours-link transition-colors">Android 다운로드</a>
                 <a href={APP_STORE_URL || '#app-download'} target={APP_STORE_URL ? '_blank' : undefined} rel={APP_STORE_URL ? 'noreferrer' : undefined} className="ours-link transition-colors">
@@ -273,7 +273,7 @@ export default function Home({ darkMode, setDarkMode, uiTheme, setUiTheme, uiThe
               </div>
             </div>
             <p className="mt-3 text-xs ours-muted">
-              신규 가입자는 결제 정보 없이 30일 동안 Pro 권한을 사용할 수 있고, 체험 종료 후 자동 결제되지 않습니다.
+              로그인하면 결제 정보 없이 전체 변환 기능을 무료로 이용할 수 있습니다.
             </p>
           </div>
         </section>
@@ -358,29 +358,23 @@ export default function Home({ darkMode, setDarkMode, uiTheme, setUiTheme, uiThe
             </div>
 
             <div className="rounded-3xl ours-card p-6 sm:p-7">
-              <span className="ours-section-kicker">Pricing</span>
-              <h3 className="text-xl font-bold ours-title mt-2">가입 전에 확인하는 요금</h3>
+              <span className="ours-section-kicker">Free Access</span>
+              <h3 className="text-xl font-bold ours-title mt-2">결제 없이 전체 기능을 이용하세요</h3>
               <div className="rounded-2xl ours-soft-card p-4 mt-4">
-                <p className="text-xs ours-muted">첫 가입 혜택</p>
-                <p className="text-lg font-bold ours-title mt-1">30일 Pro 체험</p>
-                <p className="text-xs ours-muted mt-2">결제 정보 없이 제공되며 자동 유료 전환 없음</p>
+                <p className="text-xs ours-muted">비로그인</p>
+                <p className="text-lg font-bold ours-title mt-1">짧은 파일 체험</p>
+                <p className="text-xs ours-muted mt-2">현재 화면에서 결과를 확인할 수 있습니다.</p>
               </div>
               <div className="rounded-2xl ours-soft-card p-4 mt-4">
-                <p className="text-xs ours-muted">Free</p>
-                <p className="text-lg font-bold ours-title mt-1">월 10시간</p>
-                <p className="text-xs ours-muted mt-2">전사 + 교정 + 기록본 저장 기본 제공</p>
-              </div>
-              <div className="rounded-2xl ours-soft-card p-4 mt-3">
-                <p className="text-xs ours-muted">Pro</p>
-                <p className="text-lg font-bold ours-title mt-1">월 8,800원(VAT 포함) / 무제한</p>
-                <p className="text-[11px] ours-muted mt-1">공급가 8,000원 + 부가세 10%(800원)</p>
-                <p className="text-xs ours-muted mt-2">우선 처리 + 고빈도 사용 팀 권장</p>
+                <p className="text-xs ours-muted">로그인 사용자</p>
+                <p className="text-lg font-bold ours-title mt-1">무료 · 제한 없음</p>
+                <p className="text-xs ours-muted mt-2">전사, 교정, 요약, 기록본 저장 기능을 모두 제공합니다.</p>
               </div>
               <a
-                href={MALLOG24_PRICING_URL}
+                href={MALLOG24_ACCESS_URL}
                 className="inline-flex items-center gap-2 mt-4 text-sm font-semibold ours-link"
               >
-                요금제 자세히 보기
+                무료 이용 안내 보기
                 <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7l5 5m0 0l-5 5m5-5H6" />
                 </svg>
@@ -419,9 +413,9 @@ export default function Home({ darkMode, setDarkMode, uiTheme, setUiTheme, uiThe
                     </p>
                   </div>
                   <div className="rounded-2xl ours-soft-card p-4">
-                    <p className="text-sm ours-title font-semibold">무료 검증 후 유료 전환</p>
+                    <p className="text-sm ours-title font-semibold">로그인 후 무료 이용</p>
                     <p className="text-xs ours-muted mt-2 leading-relaxed">
-                      월 10시간까지는 결제 없이 테스트할 수 있고, 반복 실무에 맞는 경우에만 Pro로 전환하면 됩니다.
+                      결제나 구독 없이 전체 변환 기능과 기록 관리 기능을 계속 사용할 수 있습니다.
                     </p>
                   </div>
                 </div>
@@ -657,7 +651,7 @@ export default function Home({ darkMode, setDarkMode, uiTheme, setUiTheme, uiThe
                   ['음성 파일은 얼마나 보관되나요?', '원본 음성은 변환 목적의 임시 처리 후 삭제하고, 결과 텍스트와 기록본만 계정 기능 범위 안에서 관리합니다.'],
                   ['영어 음성도 지원하나요?', '한국어와 영어를 지원하며, 업로드 전에 언어를 직접 선택할 수 있습니다.'],
                   ['여러 화자 구분이 가능한가요?', '회의/통화 유형에서는 화자 구분 형식을 우선 적용합니다. 발화가 겹치지 않을수록 품질이 더 좋아집니다.'],
-                  ['첫 가입 30일 Pro 체험은 자동 결제되나요?', '아닙니다. 신규 가입자는 결제 정보 없이 30일 동안 Pro 권한을 사용하며, 체험 종료 후 Free 월 10시간 또는 Pro 구독을 직접 선택합니다.'],
+                  ['결제나 구독이 필요한가요?', '아닙니다. 로그인하면 전체 변환 기능을 무료로 이용할 수 있으며 인앱결제나 정기 구독을 운영하지 않습니다.'],
                 ].map(([title, body]) => (
                   <div key={title} className="rounded-2xl ours-soft-card p-4">
                     <p className="text-sm ours-title font-semibold">{title}</p>

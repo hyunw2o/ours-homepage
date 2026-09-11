@@ -1,7 +1,7 @@
 import Head from 'next/head'
 import Link from 'next/link'
 
-const LEGAL_DOC_VERSION = process.env.NEXT_PUBLIC_LEGAL_DOC_VERSION || 'v2026.05.23'
+const LEGAL_DOC_VERSION = process.env.NEXT_PUBLIC_LEGAL_DOC_VERSION || 'v2026.09.11'
 
 function ThemeToggle({ darkMode, setDarkMode }) {
   return (
@@ -58,7 +58,7 @@ export default function TermsEn({ darkMode, setDarkMode }) {
       <main className="py-14 sm:py-20">
         <div className="max-w-4xl mx-auto px-6 space-y-5">
           <div className="text-center mb-8">
-            <p className="text-xs text-slate-400 dark:text-slate-500 mb-2">Effective date: May 23, 2026 · Doc version: {LEGAL_DOC_VERSION}</p>
+            <p className="text-xs text-slate-400 dark:text-slate-500 mb-2">Effective date: September 11, 2026 · Doc version: {LEGAL_DOC_VERSION}</p>
             <h1 className="text-3xl sm:text-4xl font-bold text-slate-900 dark:text-white">Terms of Service</h1>
             <p className="text-sm text-slate-500 dark:text-slate-400 mt-3">
               These Terms define rights and responsibilities for using mallog24 web and mobile services operated by OURS.
@@ -86,44 +86,35 @@ export default function TermsEn({ darkMode, setDarkMode }) {
             </ul>
           </Section>
 
-          <Section title="4. Plans, Product Information, and Billing">
+          <Section title="4. Free Access Policy">
             <ul className="list-disc pl-5 space-y-1">
-              <li>Free plans are subject to announced monthly usage limits.</li>
-              <li>Paid product details are disclosed in the service UI (e.g., product name, monthly fee, service period, included features).</li>
-              <li>Current paid plan baseline: <strong>mallog24 Pro Monthly Subscription (KRW 8,800/month, VAT included)</strong>, auto-renewed every month from payment approval time.</li>
-              <li>On iOS, mallog24 Pro may be purchased through Apple App Store in-app subscriptions. Final pricing is displayed based on the user&apos;s App Store country/region and Apple checkout.</li>
-              <li>Web/Android billing and iOS App Store subscriptions may differ in checkout path, cancellation method, and refund process.</li>
-              <li>Payments and refunds follow applicable law, payment provider rules, and Apple App Store policies.</li>
+              <li>mallog24 does not offer paid plans, recurring subscriptions, or in-app purchases on web, Android, or iOS.</li>
+              <li>Signed-in users can use transcription, correction, summaries, and saved records for free.</li>
+              <li>A short abuse-prevention allowance applies to guest trials.</li>
             </ul>
           </Section>
 
-          <Section title="5. Checkout and Subscription Registration Flow">
-            <ol className="list-decimal pl-5 space-y-1">
-              <li>The user logs in and selects a plan from the pricing page or app settings.</li>
-              <li>On web/Android, the payment provider checkout displays product name, amount, billing cycle, payment method, and terms. On iOS, the Apple checkout sheet provides the purchase confirmation.</li>
-              <li>Once payment is approved, subscription is activated immediately and billing period starts.</li>
-              <li>To stop renewal, the user must cancel from the relevant platform&apos;s subscription management before the next billing date.</li>
-            </ol>
-          </Section>
-
-          <Section title="6. Refund Policy">
+          <Section title="5. Usage and Reliability">
             <ul className="list-disc pl-5 space-y-1">
-              <li>Full refund may be requested within 7 days after payment if no usage has occurred.</li>
-              <li>If usage exists, partial refunds for the current cycle may be limited; cancellation takes effect from the next cycle.</li>
-              <li>Duplicate charges or verified billing errors are fully refunded after verification.</li>
-              <li>Refund requests and approval for Apple App Store in-app subscriptions follow Apple&apos;s policies and customer support process.</li>
-              <li>Refund settlement timing depends on payment provider/card issuer policies.</li>
-              <li>Mandatory consumer protection laws prevail over this policy where applicable.</li>
+              <li>Usage may be measured for capacity planning, error analysis, and abuse prevention.</li>
+              <li>Temporary throughput or concurrency limits may be applied to preserve service reliability and security.</li>
+              <li>Material changes to access conditions will be announced with an effective date.</li>
             </ul>
           </Section>
 
-          <Section title="7. Product Registration and Change Procedure">
-            <ol className="list-decimal pl-5 space-y-1">
-              <li>Before launch, we internally review paid-product name, price, billing cycle, refund rules, and support contact.</li>
-              <li>The same values are registered in the payment provider dashboard or App Store Connect and cross-checked against checkout/Apple purchase UI and legal pages.</li>
-              <li>After registration, we run test transactions (success/cancel/failure/refund) before enabling live billing.</li>
-              <li>When product data changes, reason, effective date, and document version are announced in advance when material.</li>
-            </ol>
+          <Section title="6. Legacy Transaction Records">
+            <ul className="list-disc pl-5 space-y-1">
+              <li>Transaction records created while billing was previously available are retained only as required for legal, accounting, and dispute-handling purposes.</li>
+              <li>Questions about corrections or refunds for legacy transactions may be submitted to customer support.</li>
+              <li>No new payment information is collected and no new paid-service agreement is offered.</li>
+            </ul>
+          </Section>
+
+          <Section title="7. Policy Changes">
+            <ul className="list-disc pl-5 space-y-1">
+              <li>Service or policy changes are announced with the reason, effective date, and document version.</li>
+              <li>Changes that materially affect user rights or obligations are announced within a reasonable advance period.</li>
+            </ul>
           </Section>
 
           <Section title="8. Responsibility for Uploaded Content">

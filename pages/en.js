@@ -11,7 +11,7 @@ const MALLOG24_URL =
   'https://mallog24.com'
 const MALLOG24_INFO_URL = '/mallog24-en'
 const MALLOG24_GUIDE_URL = '/mallog24-guide-en'
-const MALLOG24_PRICING_URL = `${MALLOG24_URL}/pricing-en`
+const MALLOG24_ACCESS_URL = `${MALLOG24_URL}/pricing-en`
 const PLAY_STORE_URL = process.env.NEXT_PUBLIC_PLAY_STORE_URL || 'https://play.google.com/store/apps/details?id=com.mallog24.app&pcampaignid=web_share'
 const APP_STORE_URL = process.env.NEXT_PUBLIC_APP_STORE_URL || 'https://apps.apple.com/us/app/mallog24/id6765552782'
 const BUSINESS_NAME = process.env.NEXT_PUBLIC_BUSINESS_NAME || 'OURS'
@@ -258,9 +258,9 @@ export default function Home({ darkMode, setDarkMode, uiTheme, setUiTheme, uiThe
             </p>
 
             <div className="mb-8 flex flex-wrap items-center justify-center gap-2">
-              <span className="px-3 py-1 rounded-full text-xs font-semibold ours-chip">30-day Pro trial for new signups</span>
-              <span className="px-3 py-1 rounded-full text-xs font-semibold ours-chip">Free 10h/month</span>
-              <span className="px-3 py-1 rounded-full text-xs font-semibold ours-chip">Pro KRW 8,800/month (VAT included, Unlimited)</span>
+              <span className="px-3 py-1 rounded-full text-xs font-semibold ours-chip">Free for signed-in users</span>
+              <span className="px-3 py-1 rounded-full text-xs font-semibold ours-chip">Unlimited transcription</span>
+              <span className="px-3 py-1 rounded-full text-xs font-semibold ours-chip">No payment or subscription</span>
             </div>
 
             <div className="flex flex-col items-center justify-center gap-3">
@@ -274,7 +274,7 @@ export default function Home({ darkMode, setDarkMode, uiTheme, setUiTheme, uiThe
                 </svg>
               </a>
               <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-sm font-semibold">
-                <a href={MALLOG24_PRICING_URL} className="ours-link transition-colors">View pricing</a>
+                <a href={MALLOG24_ACCESS_URL} className="ours-link transition-colors">Free access details</a>
                 <Link href={MALLOG24_GUIDE_URL} className="ours-link transition-colors">Usage Guide</Link>
                 <a href={PLAY_STORE_URL} target="_blank" rel="noreferrer" className="ours-link transition-colors">Android Download</a>
                 <a href={APP_STORE_URL || '#app-download'} target={APP_STORE_URL ? '_blank' : undefined} rel={APP_STORE_URL ? 'noreferrer' : undefined} className="ours-link transition-colors">
@@ -283,7 +283,7 @@ export default function Home({ darkMode, setDarkMode, uiTheme, setUiTheme, uiThe
               </div>
             </div>
             <p className="mt-3 text-xs ours-muted">
-              New users can use Pro access for 30 days without payment information, and the trial does not convert into a paid subscription automatically.
+              Sign in to use the full transcription workflow for free without payment information.
             </p>
           </div>
         </section>
@@ -368,29 +368,23 @@ export default function Home({ darkMode, setDarkMode, uiTheme, setUiTheme, uiThe
             </div>
 
             <div className="rounded-3xl ours-card p-6 sm:p-7">
-              <span className="ours-section-kicker">Pricing</span>
-              <h3 className="text-xl font-bold ours-title mt-2">Plan overview before signup</h3>
+              <span className="ours-section-kicker">Free Access</span>
+              <h3 className="text-xl font-bold ours-title mt-2">Use the full workflow without payment</h3>
               <div className="rounded-2xl ours-soft-card p-4 mt-4">
-                <p className="text-xs ours-muted">New signup benefit</p>
-                <p className="text-lg font-bold ours-title mt-1">30-day Pro trial</p>
-                <p className="text-xs ours-muted mt-2">No payment information required and no automatic paid conversion</p>
+                <p className="text-xs ours-muted">Guest</p>
+                <p className="text-lg font-bold ours-title mt-1">Short-file trial</p>
+                <p className="text-xs ours-muted mt-2">Review results on the current screen before signing in.</p>
               </div>
               <div className="rounded-2xl ours-soft-card p-4 mt-4">
-                <p className="text-xs ours-muted">Free</p>
-                <p className="text-lg font-bold ours-title mt-1">10 hours / month</p>
-                <p className="text-xs ours-muted mt-2">Transcription + correction + saved records included</p>
-              </div>
-              <div className="rounded-2xl ours-soft-card p-4 mt-3">
-                <p className="text-xs ours-muted">Pro</p>
-                <p className="text-lg font-bold ours-title mt-1">KRW 8,800 / month (VAT included), Unlimited</p>
-                <p className="text-[11px] ours-muted mt-1">Base KRW 8,000 + VAT 10% (KRW 800)</p>
-                <p className="text-xs ours-muted mt-2">Priority processing for frequent use</p>
+                <p className="text-xs ours-muted">Signed in</p>
+                <p className="text-lg font-bold ours-title mt-1">Free · Unlimited</p>
+                <p className="text-xs ours-muted mt-2">Transcription, correction, summaries, and saved records are all included.</p>
               </div>
               <a
-                href={MALLOG24_PRICING_URL}
+                href={MALLOG24_ACCESS_URL}
                 className="inline-flex items-center gap-2 mt-4 text-sm font-semibold ours-link"
               >
-                View pricing details
+                View free access details
                 <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7l5 5m0 0l-5 5m5-5H6" />
                 </svg>
@@ -429,9 +423,9 @@ export default function Home({ darkMode, setDarkMode, uiTheme, setUiTheme, uiThe
                     </p>
                   </div>
                   <div className="rounded-2xl ours-soft-card p-4">
-                    <p className="text-sm ours-title font-semibold">Validate free, upgrade when needed</p>
+                    <p className="text-sm ours-title font-semibold">Free access after sign-in</p>
                     <p className="text-xs ours-muted mt-2 leading-relaxed">
-                      Users can test real uploads under the 10-hour free plan first, then move to Pro only when the workflow proves valuable.
+                      Continue using the complete transcription and records workflow without payment or a subscription.
                     </p>
                   </div>
                 </div>
@@ -668,7 +662,7 @@ export default function Home({ darkMode, setDarkMode, uiTheme, setUiTheme, uiThe
                   ['How long are audio files stored?', 'Raw audio is handled temporarily for transcription and removed after processing. Structured results remain within the account feature scope.'],
                   ['Does it support English?', 'Yes. Korean and English are both supported, and users can choose the language before upload.'],
                   ['Can it separate multiple speakers?', 'Meeting and call modes prioritize speaker-aware formatting. Clear audio with less overlap improves quality.'],
-                  ['Does the 30-day Pro trial bill automatically?', 'No. New users receive Pro access for 30 days without payment information, then choose the free 10-hour monthly tier or a Pro subscription after the trial.'],
+                  ['Do I need a payment or subscription?', 'No. Signed-in users can use the full transcription workflow for free, and mallog24 does not offer in-app purchases or recurring subscriptions.'],
                 ].map(([title, body]) => (
                   <div key={title} className="rounded-2xl ours-soft-card p-4">
                     <p className="text-sm ours-title font-semibold">{title}</p>
