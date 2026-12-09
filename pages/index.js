@@ -361,9 +361,9 @@ export default function Home({ darkMode, setDarkMode, uiTheme, setUiTheme, uiThe
               <span className="ours-section-kicker">Free Access</span>
               <h3 className="text-xl font-bold ours-title mt-2">결제 없이 전체 기능을 이용하세요</h3>
               <div className="rounded-2xl ours-soft-card p-4 mt-4">
-                <p className="text-xs ours-muted">비로그인</p>
-                <p className="text-lg font-bold ours-title mt-1">짧은 파일 체험</p>
-                <p className="text-xs ours-muted mt-2">현재 화면에서 결과를 확인할 수 있습니다.</p>
+                <p className="text-xs ours-muted">이용 조건</p>
+                <p className="text-lg font-bold ours-title mt-1">로그인 후 시작</p>
+                <p className="text-xs ours-muted mt-2">계정으로 로그인하면 녹음과 파일 변환을 이용할 수 있습니다.</p>
               </div>
               <div className="rounded-2xl ours-soft-card p-4 mt-4">
                 <p className="text-xs ours-muted">로그인 사용자</p>

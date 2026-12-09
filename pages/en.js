@@ -371,9 +371,9 @@ export default function Home({ darkMode, setDarkMode, uiTheme, setUiTheme, uiThe
               <span className="ours-section-kicker">Free Access</span>
               <h3 className="text-xl font-bold ours-title mt-2">Use the full workflow without payment</h3>
               <div className="rounded-2xl ours-soft-card p-4 mt-4">
-                <p className="text-xs ours-muted">Guest</p>
-                <p className="text-lg font-bold ours-title mt-1">Short-file trial</p>
-                <p className="text-xs ours-muted mt-2">Review results on the current screen before signing in.</p>
+                <p className="text-xs ours-muted">Access</p>
+                <p className="text-lg font-bold ours-title mt-1">Sign in to start</p>
+                <p className="text-xs ours-muted mt-2">Use your account to record and transcribe audio.</p>
               </div>
               <div className="rounded-2xl ours-soft-card p-4 mt-4">
                 <p className="text-xs ours-muted">Signed in</p>
