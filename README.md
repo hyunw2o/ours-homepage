@@ -34,7 +34,6 @@ cp .env.local.example .env.local
 - `NEXT_PUBLIC_REPRESENTATIVE_NAME`: representative name shown in footer and privacy page
 - `NEXT_PUBLIC_BUSINESS_ADDRESS`: business address shown in footer and privacy page
 - `NEXT_PUBLIC_ECOMMERCE_REG_NUMBER`: e-commerce registration number shown in footer (`통신판매업 신고 면제 대상` if exempt)
-- `NEXT_PUBLIC_LEGAL_DOC_VERSION`: legal document version string shown in privacy/terms/policy pages
 
 ## Key Pages
 
@@ -42,6 +41,14 @@ cp .env.local.example .env.local
 - `/en`: English homepage
 - `/mallog24`: mallog24 소개 페이지 (KR)
 - `/mallog24-en`: mallog24 introduction page (EN)
+
+## Legal Documents
+
+법률 문서의 원본은 mallog24 웹(`https://www.mallog24.com`)입니다. 이 저장소에는 사본을 두지 않습니다.
+
+- `/privacy`, `/privacy-en`, `/terms`, `/terms-en`, `/company-policy`, `/company-policy-en`은 `next.config.mjs`에서 같은 경로의 `www.mallog24.com`으로 308 영구 리다이렉트됩니다.
+- 페이지 안의 링크는 `components/legalLinks.js`의 `LEGAL_URLS`로 원본 주소에 직접 연결합니다.
+- 문구를 고칠 때는 darakbang-transcription 저장소의 `frontend/content/staticSiteContent.js`, `frontend/content/privacyPolicy.js`를 수정합니다.
 
 [API routes](https://nextjs.org/docs/api-routes/introduction) can be accessed on [http://localhost:3000/api/hello](http://localhost:3000/api/hello). This endpoint can be edited in `pages/api/hello.js`.
 

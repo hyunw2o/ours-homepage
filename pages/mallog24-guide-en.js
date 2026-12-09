@@ -1,6 +1,7 @@
 import Head from 'next/head'
 import Link from 'next/link'
 import HeaderMenuControls from '../components/HeaderMenuControls'
+import { LEGAL_URLS } from '../components/legalLinks'
 
 const MALLOG24_URL =
   process.env.NEXT_PUBLIC_MALLOG24_URL ||
@@ -140,24 +141,24 @@ export default function Mallog24GuideEn({ darkMode, setDarkMode, uiTheme, setUiT
                 >
                   Back to Product Page
                 </Link>
-                <Link
-                  href="/privacy-en"
+                <a
+                  href={LEGAL_URLS.en.privacy}
                   className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-xl text-xl ours-btn-secondary font-semibold transition-colors"
                 >
                   View Privacy Policy
-                </Link>
-                <Link
-                  href="/terms-en"
+                </a>
+                <a
+                  href={LEGAL_URLS.en.terms}
                   className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-xl text-xl ours-btn-secondary font-semibold transition-colors"
                 >
                   View Terms
-                </Link>
-                <Link
-                  href="/company-policy-en"
+                </a>
+                <a
+                  href={LEGAL_URLS.en.companyPolicy}
                   className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-xl text-xl ours-btn-secondary font-semibold transition-colors"
                 >
                   View Company Policy
-                </Link>
+                </a>
               </div>
             </div>
           </div>

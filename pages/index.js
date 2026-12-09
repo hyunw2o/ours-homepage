@@ -4,6 +4,7 @@ import Image from 'next/image'
 import { useEffect, useRef, useState } from 'react'
 import Mallog24Logo from '../components/Mallog24Logo'
 import HeaderMenuControls from '../components/HeaderMenuControls'
+import { LEGAL_URLS } from '../components/legalLinks'
 
 const MALLOG24_URL =
   process.env.NEXT_PUBLIC_MALLOG24_URL ||
@@ -675,17 +676,17 @@ export default function Home({ darkMode, setDarkMode, uiTheme, setUiTheme, uiThe
                 <Mallog24Logo className="h-5 w-auto" />
               </Link>
               <span className="text-sm ours-muted opacity-45">|</span>
-              <Link href="/privacy" className="text-sm ours-muted hover:opacity-85 transition-colors">
+              <a href={LEGAL_URLS.ko.privacy} className="text-sm ours-muted hover:opacity-85 transition-colors">
                 개인정보처리방침
-              </Link>
+              </a>
               <span className="text-sm ours-muted opacity-45">|</span>
-              <Link href="/terms" className="text-sm ours-muted hover:opacity-85 transition-colors">
+              <a href={LEGAL_URLS.ko.terms} className="text-sm ours-muted hover:opacity-85 transition-colors">
                 이용약관
-              </Link>
+              </a>
               <span className="text-sm ours-muted opacity-45">|</span>
-              <Link href="/company-policy" className="text-sm ours-muted hover:opacity-85 transition-colors">
+              <a href={LEGAL_URLS.ko.companyPolicy} className="text-sm ours-muted hover:opacity-85 transition-colors">
                 회사 정책
-              </Link>
+              </a>
               <span className="text-sm ours-muted opacity-45">|</span>
               <Link href={MALLOG24_GUIDE_URL} className="text-sm ours-muted hover:opacity-85 transition-colors">
                 mallog24 사용 가이드

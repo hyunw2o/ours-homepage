@@ -1,6 +1,24 @@
+// 법률 문서 원본은 mallog24 웹(www.mallog24.com)에 있습니다. 이 사이트는 해당 경로로 영구 이동합니다.
+const LEGAL_DOC_BASE_URL = 'https://www.mallog24.com'
+const LEGAL_DOC_PATHS = [
+  '/privacy',
+  '/privacy-en',
+  '/terms',
+  '/terms-en',
+  '/company-policy',
+  '/company-policy-en',
+]
+
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   reactStrictMode: true,
+  async redirects() {
+    return LEGAL_DOC_PATHS.map((path) => ({
+      source: path,
+      destination: `${LEGAL_DOC_BASE_URL}${path}`,
+      permanent: true,
+    }))
+  },
   async headers() {
     const isProduction = process.env.NODE_ENV === 'production'
     const scriptSrc = [

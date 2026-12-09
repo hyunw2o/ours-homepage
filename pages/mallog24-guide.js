@@ -1,6 +1,7 @@
 import Head from 'next/head'
 import Link from 'next/link'
 import HeaderMenuControls from '../components/HeaderMenuControls'
+import { LEGAL_URLS } from '../components/legalLinks'
 
 const MALLOG24_URL =
   process.env.NEXT_PUBLIC_MALLOG24_URL ||
@@ -140,24 +141,24 @@ export default function Mallog24Guide({ darkMode, setDarkMode, uiTheme, setUiThe
                 >
                   소개 페이지로 돌아가기
                 </Link>
-                <Link
-                  href="/privacy"
+                <a
+                  href={LEGAL_URLS.ko.privacy}
                   className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-xl text-xl ours-btn-secondary font-semibold transition-colors"
                 >
                   개인정보처리방침 보기
-                </Link>
-                <Link
-                  href="/terms"
+                </a>
+                <a
+                  href={LEGAL_URLS.ko.terms}
                   className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-xl text-xl ours-btn-secondary font-semibold transition-colors"
                 >
                   이용약관 보기
-                </Link>
-                <Link
-                  href="/company-policy"
+                </a>
+                <a
+                  href={LEGAL_URLS.ko.companyPolicy}
                   className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-xl text-xl ours-btn-secondary font-semibold transition-colors"
                 >
                   회사 정책 보기
-                </Link>
+                </a>
               </div>
             </div>
           </div>
