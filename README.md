@@ -70,3 +70,14 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
+
+## Deploy on Cloudflare Pages
+
+Vercel을 대체하는 정적 배포입니다.
+
+- Build command: `npm run build:cloudflare`
+- Build output directory: `out`
+- 환경변수: 코드 기본값이 운영 값이므로 필수 항목은 없습니다.
+
+보안 헤더와 법률 문서 리다이렉트는 `siteConfig.mjs` 한 곳에서 관리합니다. Vercel/`next start`에서는
+`next.config.mjs`가, Cloudflare에서는 빌드 후 생성되는 `out/_headers`, `out/_redirects`가 같은 값을 적용합니다.
