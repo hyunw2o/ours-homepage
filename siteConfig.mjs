@@ -41,7 +41,8 @@ export function buildSecurityHeaders({ isProduction }) {
   const csp = [
     "default-src 'self'",
     `script-src ${scriptSrc.join(' ')}`,
-    "style-src 'self' 'unsafe-inline'",
+    // 한글 글꼴(Pretendard) 스타일시트를 jsDelivr에서 불러옵니다. pages/_document.js 참고.
+    "style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net",
     "img-src 'self' data: blob: https:",
     "font-src 'self' data: https:",
     "media-src 'self' data: blob: https:",

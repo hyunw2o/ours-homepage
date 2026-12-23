@@ -175,6 +175,26 @@ export default function Mallog24IntroEn({ darkMode, setDarkMode, uiTheme, setUiT
             </div>
           </div>
         </section>
+        <section className="pb-20">
+          <div className="max-w-5xl mx-auto px-6">
+            <div className="rounded-3xl ours-card p-6 sm:p-8">
+              <h2 className="text-2xl font-bold ours-title mb-6">Frequently asked questions</h2>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                {[
+                  ['How long are audio files stored?', 'Raw audio is handled temporarily for transcription and removed after processing. Structured results remain within the account feature scope.'],
+                  ['Does it support English?', 'Yes. Korean and English are both supported, and users can choose the language before upload.'],
+                  ['Can it separate multiple speakers?', 'Meeting and call modes prioritize speaker-aware formatting. Clear audio with less overlap improves quality.'],
+                  ['Do I need a payment or subscription?', 'No. Signed-in users can use the full transcription workflow for free, and mallog24 does not offer in-app purchases or recurring subscriptions.'],
+                ].map(([title, body]) => (
+                  <div key={title} className="rounded-2xl ours-soft-card p-4">
+                    <p className="text-sm ours-title font-semibold">{title}</p>
+                    <p className="text-xs ours-muted mt-2 leading-relaxed">{body}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+        </section>
       </main>
     </>
   )

@@ -175,6 +175,26 @@ export default function Mallog24Intro({ darkMode, setDarkMode, uiTheme, setUiThe
             </div>
           </div>
         </section>
+        <section className="pb-20">
+          <div className="max-w-5xl mx-auto px-6">
+            <div className="rounded-3xl ours-card p-6 sm:p-8">
+              <h2 className="text-2xl font-bold ours-title mb-6">자주 묻는 질문</h2>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                {[
+                  ['음성 파일은 얼마나 보관되나요?', '원본 음성은 변환 목적의 임시 처리 후 삭제하고, 결과 텍스트와 기록본만 계정 기능 범위 안에서 관리합니다.'],
+                  ['영어 음성도 지원하나요?', '한국어와 영어를 지원하며, 업로드 전에 언어를 직접 선택할 수 있습니다.'],
+                  ['여러 화자 구분이 가능한가요?', '회의/통화 유형에서는 화자 구분 형식을 우선 적용합니다. 발화가 겹치지 않을수록 품질이 더 좋아집니다.'],
+                  ['결제나 구독이 필요한가요?', '아닙니다. 로그인하면 전체 변환 기능을 무료로 이용할 수 있으며 인앱결제나 정기 구독을 운영하지 않습니다.'],
+                ].map(([title, body]) => (
+                  <div key={title} className="rounded-2xl ours-soft-card p-4">
+                    <p className="text-sm ours-title font-semibold">{title}</p>
+                    <p className="text-xs ours-muted mt-2 leading-relaxed">{body}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+        </section>
       </main>
     </>
   )
