@@ -27,6 +27,8 @@ function mailto(subject, body) {
   return `mailto:${EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`
 }
 
+const OURCUT_DOWNLOAD_URL = 'https://github.com/hyunw2o/ourcut-download/releases/latest/download/OurCut.zip'
+
 const ko = {
   locale: 'kr',
   home: '/',
@@ -91,17 +93,19 @@ const ko = {
   },
   ourcut: {
     name: '아워컷',
-    short: '자막에 힘을 준 맥용 영상 편집기, 출시 예정',
+    short: '자막에 힘을 준 맥용 영상 편집기',
     tagline: '자막부터 끝내는 영상 편집',
     lead: '자동자막과 용량 줄이기에 힘을 실은 맥용 영상 편집 프로그램입니다.',
     features: [
       ['받아쓰기도 맥 안에서', '영상과 목소리를 인터넷으로 보내지 않습니다.'],
       ['자막을 지우면 영상도 함께', '자막 목록에서 고른 말을 영상에서 바로 잘라 냅니다.'],
-      ['화질을 지키는 가장 작은 용량', '미리 압축해 보고 알맞은 설정을 찾습니다.'],
+      ['화질을 지키면서 작게', '미리 압축해 보고 알맞은 설정을 찾습니다.'],
     ],
     platforms: 'Mac',
-    pending: '출시 예정, macOS 26 이상 애플 실리콘 맥',
-    soon: '출시 예정',
+    links: [
+      { label: 'Mac용 내려받기', href: OURCUT_DOWNLOAD_URL },
+    ],
+    pending: 'M1 이상 맥, macOS 26 이상',
     captions: ['안녕하세요', '오늘은 자막을', '넣어 볼게요'],
   },
   about: {
@@ -198,17 +202,19 @@ const en = {
   },
   ourcut: {
     name: 'OurCut',
-    short: 'A caption-first video editor for Mac, coming soon',
+    short: 'A caption-first video editor for Mac',
     tagline: 'Video editing that starts with captions',
     lead: 'OurCut is a video editor for Mac, built around automatic captions and smaller exports.',
     features: [
       ['Transcribes on your Mac', 'Your video and voice are never sent over the internet.'],
       ['Cut video by its captions', 'Pick a line in the caption list and cut those words from the video.'],
-      ['Smallest file that holds quality', 'Test compression finds the right settings before export.'],
+      ['Smaller files that hold quality', 'Test compression finds the right settings before export.'],
     ],
     platforms: 'Mac',
-    pending: 'Coming soon for Apple silicon, macOS 26 or later',
-    soon: 'Coming soon',
+    links: [
+      { label: 'Download for Mac', href: OURCUT_DOWNLOAD_URL },
+    ],
+    pending: 'Mac with M1 or later, macOS 26 or later. The app is in Korean.',
     captions: ['Hello', 'Today we’ll add', 'some captions'],
   },
   about: {

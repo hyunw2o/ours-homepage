@@ -163,7 +163,7 @@ export default function StudioHome({ content: t, darkMode, setDarkMode, uiTheme,
               <h3>{ourcut.tagline}</h3>
               <p className={s.lead}>{ourcut.lead}</p>
               <Features items={ourcut.features} />
-              <Buttons pending={ourcut.pending} />
+              <Buttons links={ourcut.links} pending={ourcut.pending} />
             </div>
             <div aria-hidden="true">
               <p className={s.screen}>{ourcut.captions[1]}</p>
