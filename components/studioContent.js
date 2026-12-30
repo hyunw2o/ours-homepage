@@ -77,7 +77,7 @@ const ko = {
     tagline: '노선을 긋는 대로 도시가 자랍니다',
     lead: '차고지를 고르고, 버스를 사고, 기사를 뽑아 첫 노선을 그려 보세요. 버스가 다니는 동네는 더 빨리 자랍니다.',
     features: [
-      ['버스 12종, 지역 10곳', '전기버스와 2층버스, 부르면 오는 콜버스까지 있습니다.'],
+      ['버스 12종, 지역 17곳', '전기버스와 2층버스, 부르면 오는 콜버스까지 있습니다.'],
       ['철도도 놓습니다', '경전철, 대형 전철, 고속철, 화물 열차를 지상과 지하로 잇습니다. 지하역 안도 둘러볼 수 있습니다.'],
       ['계절과 날씨', '비, 눈, 한파에 따라 승객과 운행이 달라집니다.'],
       ['광고와 결제가 없습니다', '한국어와 영어로 즐길 수 있습니다.'],
@@ -189,7 +189,7 @@ const en = {
     tagline: 'Draw a route and the city grows',
     lead: 'Pick a depot, buy a bus, hire a driver and draw your first route. Neighborhoods with bus service grow faster.',
     features: [
-      ['12 buses, 10 regions', 'Including electric buses, double-deckers and on-demand buses.'],
+      ['12 buses, 17 regions', 'Including electric buses, double-deckers and on-demand buses.'],
       ['Now with rail', 'Light rail, metro, high-speed and freight trains, elevated or underground. Step inside the underground stations.'],
       ['Seasons and weather', 'Rain, snow and cold snaps change demand and service.'],
       ['No ads, no purchases', 'Play in English or Korean.'],
