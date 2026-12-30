@@ -99,6 +99,7 @@ const ko = {
     features: [
       ['받아쓰기도 맥 안에서', '영상과 목소리를 인터넷으로 보내지 않습니다.'],
       ['자막을 지우면 영상도 함께', '자막 목록에서 고른 말을 영상에서 바로 잘라 냅니다.'],
+      ['자동 편집으로 초안까지', '흔들리거나 흐린 곳을 빼고 좋은 장면을 골라, 음악의 박자에 맞춰 이어 붙입니다.'],
       ['화질을 지키면서 작게', '미리 압축해 보고 알맞은 설정을 찾습니다.'],
     ],
     platforms: 'Mac',
@@ -208,6 +209,7 @@ const en = {
     features: [
       ['Transcribes on your Mac', 'Your video and voice are never sent over the internet.'],
       ['Cut video by its captions', 'Pick a line in the caption list and cut those words from the video.'],
+      ['Auto edit makes the first cut', 'It leaves out shaky and blurry parts, picks good scenes and cuts them to the beat of your music.'],
       ['Smaller files that hold quality', 'Test compression finds the right settings before export.'],
     ],
     platforms: 'Mac',
