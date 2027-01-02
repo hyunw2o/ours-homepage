@@ -163,7 +163,8 @@ export default function StudioHome({ content: t, darkMode, setDarkMode, uiTheme,
               <h3>{ourcut.tagline}</h3>
               <p className={s.lead}>{ourcut.lead}</p>
               <Features items={ourcut.features} />
-              <Buttons links={ourcut.links} pending={ourcut.pending} />
+              <Buttons links={ourcut.links} />
+              <div className={s.hint}>{ourcut.hint.map((line) => <p key={line}>{line}</p>)}</div>
             </div>
             <div aria-hidden="true">
               <p className={s.screen}>{ourcut.captions[1]}</p>

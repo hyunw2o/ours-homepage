@@ -28,12 +28,13 @@ function mailto(subject, body) {
 }
 
 const OURCUT_DOWNLOAD_URL = 'https://github.com/hyunw2o/ourcut-download/releases/latest/download/OurCut.zip'
+const OURCUT_WINDOWS_URL = 'https://github.com/hyunw2o/ourcut-download/releases/download/windows-0.10/OurCut-Windows.zip'
 
 const ko = {
   locale: 'kr',
   home: '/',
   title: 'OURS - 앱과 게임, PC 프로그램을 만드는 1인 스튜디오',
-  description: '음성 기록 앱 mallog24, 버스 회사 경영 게임 노선왕, 맥용 영상 편집기 아워컷을 만드는 1인 스튜디오 OURS입니다.',
+  description: '음성 기록 앱 mallog24, 버스 회사 경영 게임 노선왕, 영상 편집기 아워컷을 만드는 1인 스튜디오 OURS입니다.',
   nav: [
     { href: '#mallog24', label: 'mallog24' },
     { href: '#route-king', label: '노선왕' },
@@ -94,21 +95,25 @@ const ko = {
   },
   ourcut: {
     name: '아워컷',
-    short: '자막에 힘을 준 맥용 영상 편집기',
+    short: '자막에 힘을 준 영상 편집기',
     tagline: '자막부터 끝내는 영상 편집',
-    lead: '자동자막과 용량 줄이기에 힘을 실은 맥용 영상 편집 프로그램입니다.',
+    lead: '자동자막과 용량 줄이기에 힘을 실은 맥과 윈도우용 영상 편집 프로그램입니다.',
     features: [
-      ['받아쓰기도 맥 안에서', '영상과 목소리를 인터넷으로 보내지 않습니다.'],
+      ['받아쓰기도 내 컴퓨터 안에서', '영상과 목소리를 인터넷으로 보내지 않습니다.'],
       ['자막을 지우면 영상도 함께', '자막 목록에서 고른 말을 영상에서 바로 잘라 냅니다.'],
       ['자동 편집으로 초안까지', '흔들리거나 흐린 곳을 빼고 좋은 장면을 골라, 음악의 박자에 맞춰 이어 붙입니다.'],
       ['말하는 영상은 말만 남게', '오래 쉬는 곳과 틀려서 다시 말한 곳을 잘라 내고, 자막까지 넣습니다.'],
       ['화질을 지키면서 작게', '미리 압축해 보고 알맞은 설정을 찾습니다.'],
     ],
-    platforms: 'Mac',
+    platforms: 'Mac, Windows',
     links: [
       { label: 'Mac용 내려받기', href: OURCUT_DOWNLOAD_URL },
+      { label: 'Windows용 내려받기 (시험판)', href: OURCUT_WINDOWS_URL },
     ],
-    pending: 'M1 이상 맥, macOS 26 이상',
+    hint: [
+      'Mac: M1 이상, macOS 26 이상',
+      'Windows: 64비트 Windows 10 또는 11. 압축을 모두 푼 뒤 OurCut을 여세요. 처음에 파란 경고 창이 나오면 ‘추가 정보’를 누르고 ‘실행’을 누르면 됩니다.',
+    ],
     captions: ['안녕하세요', '오늘은 자막을', '넣어 볼게요'],
   },
   about: {
@@ -145,7 +150,7 @@ const en = {
   locale: 'en',
   home: '/en',
   title: 'OURS - A one-person studio making apps, games and desktop software',
-  description: 'OURS is a one-person studio behind mallog24 for voice notes, the bus company game Route King, and OurCut, a video editor for Mac.',
+  description: 'OURS is a one-person studio behind mallog24 for voice notes, the bus company game Route King, and OurCut, a video editor for Mac and Windows.',
   nav: [
     { href: '#mallog24', label: 'mallog24' },
     { href: '#route-king', label: 'Route King' },
@@ -206,21 +211,26 @@ const en = {
   },
   ourcut: {
     name: 'OurCut',
-    short: 'A caption-first video editor for Mac',
+    short: 'A caption-first video editor for Mac and Windows',
     tagline: 'Video editing that starts with captions',
-    lead: 'OurCut is a video editor for Mac, built around automatic captions and smaller exports.',
+    lead: 'OurCut is a video editor for Mac and Windows, built around automatic captions and smaller exports.',
     features: [
-      ['Transcribes on your Mac', 'Your video and voice are never sent over the internet.'],
+      ['Transcribes on your computer', 'Your video and voice are never sent over the internet.'],
       ['Cut video by its captions', 'Pick a line in the caption list and cut those words from the video.'],
       ['Auto edit makes the first cut', 'It leaves out shaky and blurry parts, picks good scenes and cuts them to the beat of your music.'],
       ['Talking videos, trimmed for you', 'It cuts long pauses and retakes, then adds the captions.'],
       ['Smaller files that hold quality', 'Test compression finds the right settings before export.'],
     ],
-    platforms: 'Mac',
+    platforms: 'Mac, Windows',
     links: [
       { label: 'Download for Mac', href: OURCUT_DOWNLOAD_URL },
+      { label: 'Download for Windows (beta)', href: OURCUT_WINDOWS_URL },
     ],
-    pending: 'Mac with M1 or later, macOS 26 or later. The app is in Korean.',
+    hint: [
+      'Mac: M1 or later, macOS 26 or later',
+      'Windows: 64-bit Windows 10 or 11. Extract the whole zip, then open OurCut. If a blue warning appears the first time, choose “More info”, then “Run anyway”.',
+      'The app is in Korean.',
+    ],
     captions: ['Hello', 'Today we’ll add', 'some captions'],
   },
   about: {

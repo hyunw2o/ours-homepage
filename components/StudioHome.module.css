@@ -87,6 +87,8 @@
 .coal .features { color: #d5d9e1; }
 .coal .features b { color: #fff; }
 .coal .buttons span { color: var(--sun); }
+.hint { margin-top: 18px; max-width: 34em; color: #d5d9e1; font-size: 15px; line-height: 1.6; }
+.hint p + p { margin-top: 4px; }
 .sky :focus-visible, .grass :focus-visible { outline-color: #0c1a2c; }
 .titleRow { display: flex; align-items: center; gap: 16px; }
 
